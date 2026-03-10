@@ -1,0 +1,3 @@
+resources:
+  - base
+  - policies/disallow-latest.yaml
